@@ -1,5 +1,9 @@
 # Four Seasons Garden 🌷
 
+[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/duoduo0721/four-seasons-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/duoduo0721/four-seasons-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+
 An original tiny gardening game for the make.fun bounty
 **“Make the best gardening game”** (`best-gardening-game-20261201-2200`,
 $100 prize pool, 50 paid places, 1st $20).
@@ -35,10 +39,10 @@ its own files. No network requests, no external assets, no accounts.
 | `game/game.js` | All game logic + canvas art (procedural, no assets) |
 | `game/style.css` | Layout and panels |
 | `main.ts` | Entrypoint the grader runs (`node main.ts`): self-checks the bundle, exits 0 |
-| `screenshots/01-garden-overview.png` | Mixed garden, all growth stages, watering can in hand |
-| `screenshots/02-planting.png` | Planting + watering a tomato seed |
-| `screenshots/03-harvest.png` | Harvesting a ripe tomato |
-| `screenshots/04-autumn.png` | Same garden in autumn |
+| `screenshots/01-garden-overview.jpg` | Mixed garden, all growth stages, watering can in hand |
+| `screenshots/02-planting.jpg` | Planting + watering a tomato seed |
+| `screenshots/03-harvest.jpg` | Harvesting a ripe tomato |
+| `screenshots/04-autumn.jpg` | Same garden in autumn |
 | `LICENSE` | MIT |
 
 Screenshot helpers (real renders of the game's own code, no mocks):
@@ -59,15 +63,12 @@ stage is visible at once.
 
 ## Status / what is still needed before submitting
 
-This tree is the **game + screenshots + entrypoint only**. It is NOT yet
-submitted, and no account, repository or payment was created.
+Public repository: https://github.com/duoduo0721/four-seasons-garden
+(`main` branch, MIT license, `vendor/makefun-game.ts` copied from the kit
+unchanged, screenshots as JPEG, dossier verified locally with
+`MAKEFUN_OUTPUT_DIR=out node main.ts` exit 0).
 
-- ❌ `vendor/makefun-game.ts` (copied from the kit unchanged) is **missing**:
-  the kit was not downloaded in this session, so it still has to be fetched
-  from the kit and placed under `vendor/`.
-- ❌ No public GitHub repository, no commit, no README badges / repo About,
-  no `.makefun/owner.json` — the user must create the repo (created after
-  the competition opened) and push this tree.
+Still needed:
 - ❌ No transcript bundle — the submission needs the agent sessions that
   built the entry (`node cli/makefun.mjs bundle` from inside the kit).
 - ❌ No sign-in / submit — needs the user's make.fun account (Solana wallet
