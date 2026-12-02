@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Four Seasons Garden — a tiny gardening game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🌷 <span>Four Seasons Garden</span> <em>· grow · water · harvest</em></div>
+    <div class="stats">
+      <div class="stat" id="stat-coins" title="Coins">🪙 <b id="coins">60</b></div>
+      <div class="stat" id="stat-day" title="Day and season">📅 <b id="day-label">Day 1 · Spring</b></div>
+      <div class="stat" id="stat-weather" title="Weather">☀️ <b id="weather-label">Sunny</b></div>
+      <div class="stat" id="stat-score" title="Harvests">🧺 <b id="harvest-count">0</b> harvested</div>
+    </div>
+    <div id="season-cal" title="Season calendar">
+      <span class="season" data-season="spring">🌱 Spring</span>
+      <span class="season" data-season="summer">☀️ Summer</span>
+      <span class="season" data-season="autumn">🍂 Autumn</span>
+      <span class="season" data-season="winter">❄️ Winter</span>
+      <span id="season-progress"><i></i></span>
+    </div>
+    <div class="top-actions">
+      <button id="btn-sound" title="Toggle sound">🔊</button>
+      <button id="btn-new" title="Start a new garden">🌱 New</button>
+    </div>
+  </header>
+
+  <main>
+    <aside id="sidebar">
+      <section class="panel" id="seed-shop">
+        <h2>🌰 Seed Shop <span class="hint">click a seed to plant it</span></h2>
+        <div id="seed-grid"></div>
+      </section>
+      <section class="panel" id="harvest-panel">
+        <h2>🧺 Harvest Basket</h2>
+        <div id="harvest-grid"><p class="empty">Nothing harvested yet — grow something!</p></div>
+        <button id="btn-sell">💰 Sell all harvest</button>
+      </section>
+      <section class="panel" id="goals-panel">
+        <h2>🏆 Garden Goals</h2>
+        <ul id="goals"></ul>
+      </section>
+    </aside>
+
+    <section id="garden-wrap">
+      <canvas id="garden" width="960" height="620"></canvas>
+      <div id="tooltip" hidden></div>
+      <div id="toast" hidden></div>
+      <div id="hand" title="Tool in hand">🖐️ In hand: <b id="hand-label">💧 Watering Can</b></div>
+    </section>
+  </main>
+
+  <footer id="toolbar">
+    <button class="tool selected" data-tool="water" title="Water a plot (hotkey 1)">💧<span>Watering Can</span><kbd>1</kbd></button>
+    <button class="tool" data-tool="seed" title="Plant the selected seed (hotkey 2)">🌰<span>Plant Seed</span><kbd>2</kbd></button>
+    <button class="tool" data-tool="fertilizer" title="Feed a plant to boost growth (hotkey 3)">🌿<span>Fertilizer</span><kbd>3</kbd></button>
+    <button class="tool" data-tool="harvest" title="Harvest a ripe crop (hotkey 4)">🧺<span>Harvest</span><kbd>4</kbd></button>
+    <button class="tool" data-tool="shovel" title="Clear a plot (hotkey 5)">⛏️<span>Shovel</span><kbd>5</kbd></button>
+    <div id="tip">💡 Tip: pick a seed, click a bed to plant it, water it, and harvest when it sparkles. Rain waters everything for free!</div>
+  </footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
